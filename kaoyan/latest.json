@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "s": 0,
+      "k": 0,
+      "t": "阅读推断 · 区分相关与因果",
+      "p": "A study found that people who borrowed more books also reported higher levels of trust in their neighbors. Yet the researchers stopped short of recommending a reading campaign. People who already trusted others, they noted, might simply have been more willing to share public resources.\n\nWhy did the researchers hesitate to recommend a campaign?",
+      "a": [
+        "Public libraries had few books.",
+        "The direction of the link was uncertain.",
+        "Trust was impossible to measure.",
+        "Readers rarely used public services."
+      ],
+      "answer": 1,
+      "why": "Yet 提示转折。最后一句提出反向解释，原本信任他人的人可能更愿意使用公共资源。因此不能认定阅读提高了信任。C 把研究限制夸大为无法测量。"
+    },
+    {
+      "s": 1,
+      "k": 3,
+      "t": "隐函数偏导与积分上下限",
+      "p": "由 z + ln z = 1 + ∫ᵧˣ (1+t²) dt 确定正函数 z(x,y)。求在 x=y=1 处 ∂z/∂x − ∂z/∂y 的值。",
+      "a": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "why": "代入 x=y=1 得 z=1，左端导数乘子 1+1/z=2。对上限求导得 2zₓ=2，对下限求导得 2zᵧ=−2。相减得 2。选 0 通常是漏了下限的负号。"
+    },
+    {
+      "s": 2,
+      "k": 0,
+      "t": "复合轮系 · 方向与转速",
+      "p": "齿轮 1 与 2 外啮合，2 与 3 同轴固连，3 与 4 外啮合。齿数依次为 20、60、25、100。若 1 轮顺时针转动 960 r/min，从轴线同侧看，4 轮如何转动？",
+      "a": [
+        "顺时针 80 r/min",
+        "逆时针 80 r/min",
+        "顺时针 240 r/min",
+        "逆时针 320 r/min"
+      ],
+      "answer": 0,
+      "why": "两次外啮合，两次反向，输出与输入同向。两级转速比相乘为 (60/20)×(100/25)=12，输出 960/12=80 r/min。"
+    },
+    {
+      "s": 3,
+      "k": 0,
+      "t": "认识论 · 材料对应原理",
+      "p": "研究者用旧模型预测洪水，却在连续实测中发现偏差。他们据此修正模型，再用下一汛期的观测数据验证预测。材料中最后一个环节主要表明什么？",
+      "a": [
+        "认识是实践的唯一来源",
+        "已有理论是检验真理的唯一标准",
+        "实践可以脱离客观条件",
+        "实践是检验真理的唯一标准"
+      ],
+      "answer": 3,
+      "why": "题眼是最后一个环节，即把预测与新的客观观测作比较。发现偏差可以推动认识发展，检验修正后的结论则直接体现实践的检验作用。"
+    }
+  ]
+}
